@@ -35,7 +35,7 @@ Khác với các builder phức tạp khác, Retizo cung cấp **bot template c�
 
 Retizo được build công khai — bạn có thể theo dõi quá trình phát triển, đề xuất feature, và là một trong những user đầu tiên sử dụng.
 
-- 💬 [Discord Community](https://discord.gg/CzjGmgtEEq)
+- 💬 [Discord Community](https://discord.gg/RFmNSvYxVw)
 - 📺 [YouTube Build Journey](https://youtube.com/@retizo)
 - 📧 support@retizo.com
 
